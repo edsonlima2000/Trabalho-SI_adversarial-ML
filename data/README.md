@@ -1,5 +1,4 @@
 # Dados
 
-O Fashion-MNIST é carregado pelo `torchvision` neste diretório. Os arquivos
-utilizados no experimento estão versionados no repositório e, caso estejam
-ausentes, serão baixados automaticamente.
+O Fashion-MNIST é baixado automaticamente pelo `torchvision` neste diretório.
+Os arquivos do dataset não são versionados.

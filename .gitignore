@@ -3,3 +3,12 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .streamlit/
+data/FashionMNIST/
+models/*.pth
+results/metrics/*.csv
+results/images/*.png
+results/charts/*.png
+results/logs/*.log
+!data/README.md
+!models/.gitkeep
+!results/**/.gitkeep
