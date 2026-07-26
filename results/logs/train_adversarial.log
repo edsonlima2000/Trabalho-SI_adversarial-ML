@@ -1,0 +1,15 @@
+2026-07-25 20:16:03,977 | INFO | Início: tipo=adversarial épocas=1 amostras=1024 batch=128 dispositivo=cpu
+2026-07-25 20:16:05,309 | INFO | Época 1/1 | loss=2.2506 | acurácia_treino=0.1494
+2026-07-25 20:16:05,321 | INFO | Modelo salvo em C:\Users\edson\OneDrive\VPN_NATURA\python\Trabalho-SI_adversarial-ML\models\cnn_adversarial.pth | tempo=1.33s
+2026-07-25 21:39:03,878 | INFO | Início: tipo=adversarial épocas=10 amostras=60000 batch=128 dispositivo=cpu
+2026-07-25 21:40:27,651 | INFO | Época 1/10 | loss=1.0209 | acurácia_treino=0.6117
+2026-07-25 21:41:49,349 | INFO | Época 2/10 | loss=0.7681 | acurácia_treino=0.6954
+2026-07-25 21:43:03,557 | INFO | Época 3/10 | loss=0.6895 | acurácia_treino=0.7249
+2026-07-25 21:44:20,284 | INFO | Época 4/10 | loss=0.6175 | acurácia_treino=0.7588
+2026-07-25 21:45:34,644 | INFO | Época 5/10 | loss=0.5695 | acurácia_treino=0.7818
+2026-07-25 21:46:50,247 | INFO | Época 6/10 | loss=0.5148 | acurácia_treino=0.8053
+2026-07-25 21:48:05,318 | INFO | Época 7/10 | loss=0.4641 | acurácia_treino=0.8306
+2026-07-25 21:49:20,241 | INFO | Época 8/10 | loss=0.4195 | acurácia_treino=0.8494
+2026-07-25 21:50:35,144 | INFO | Época 9/10 | loss=0.3829 | acurácia_treino=0.8657
+2026-07-25 21:51:51,277 | INFO | Época 10/10 | loss=0.3566 | acurácia_treino=0.8743
+2026-07-25 21:51:51,288 | INFO | Modelo salvo em C:\Users\edson\OneDrive\VPN_NATURA\python\Trabalho-SI_adversarial-ML\models\cnn_adversarial.pth | tempo=767.40s

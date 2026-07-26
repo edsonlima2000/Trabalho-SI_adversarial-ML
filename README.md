@@ -212,16 +212,18 @@ FGSM, `epsilon = 0,15`, Fashion-MNIST, esta CNN e o cenário white-box testado.
 
 ## Arquivos disponíveis no GitHub
 
-O código-fonte, os testes e a documentação são versionados. Os seguintes
-artefatos locais não são enviados ao GitHub:
+O repositório inclui:
 
-- ambiente virtual `.venv`;
+- código-fonte, testes e documentação;
 - arquivos do Fashion-MNIST;
-- checkpoints `.pth`;
-- CSV, gráficos, imagens e logs gerados.
+- checkpoints treinados dos modelos padrão e protegido;
+- CSV de métricas e resultados por amostra;
+- gráficos, exemplos adversariais e logs.
 
-Quem clonar o projeto deverá instalar as dependências, treinar os dois modelos
-e executar a avaliação.
+O ambiente virtual `.venv`, caches e bytecode Python não são versionados,
+porque são arquivos locais reconstruíveis. Depois de clonar o projeto, ainda é
+necessário instalar as dependências, mas os modelos e resultados oficiais já
+estarão disponíveis.
 
 ## Documentação complementar
 
