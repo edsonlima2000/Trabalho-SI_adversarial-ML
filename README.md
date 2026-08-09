@@ -1,5 +1,7 @@
 # Adversarial ML Lab
 
+![Adversarial ML Lab social preview](artwork/social-preview.jpg)
+
 A reproducible PyTorch lab for evaluating FGSM evasion attacks and adversarial training on Fashion-MNIST.
 
 [Português](#português)
